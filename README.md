@@ -36,13 +36,16 @@ Berikut adalah beberapa tangkapan layar dari aplikasi ini.
 ---
 
 ### Halaman Login
-*(Tempat untuk screenshot halaman login)*
+![img_1.png](img_1.png)
+
+### Dashboard Penawaran
+![img.png](img.png)
 
 ### Dashboard Statistik Member
-*(Tempat untuk screenshot dashboard member)*
+![img_2.png](img_2.png)
 
 ### Dashboard Admin & Manajemen User
-*(Tempat untuk screenshot halaman admin)*
+![img_3.png](img_3.png)
 
 ---
 
@@ -60,8 +63,8 @@ Untuk menjalankan proyek ini di lingkungan lokal, ikuti langkah-langkah berikut:
 
 1.  **Clone Repositori**
     ```bash
-    git clone https://github.com/username/doubletap.git
-    cd doubletap
+    git clone https://github.com/IndraSuryadilaga/Double-Tap.git
+    cd Doubel-Tap
     ```
 
 2.  **Install Dependencies**
